@@ -1,1 +1,3 @@
 Aujourd'hui, j'apprends Git
+git est génial avec VS Code
+nblhiyfluykujoùibjbuikjuibuibiukv
